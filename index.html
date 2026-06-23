@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nisoliii</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Georgia', serif;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
+    url('https://images.unsplash.com/photo-1512820790803-83ca734da794');
+    background-size:cover;
+    background-position:center;
+}
+
+h1{
+    font-size:4rem;
+    letter-spacing:4px;
+}
+
+.subtitle{
+    margin-top:15px;
+    color:#cfcfcf;
+    font-size:1.2rem;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:30px;
+    border-left:4px solid white;
+    padding-left:15px;
+}
+
+.about{
+    background:#111;
+    border-radius:20px;
+    padding:30px;
+    line-height:1.8;
+}
+
+.books{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.book-card{
+    background:#151515;
+    padding:20px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.book-card:hover{
+    transform:translateY(-8px);
+}
+
+.book-card h3{
+    margin-bottom:10px;
+}
+
+.book-card p{
+    color:#bfbfbf;
+}
+
+.socials{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.socials a{
+    text-decoration:none;
+    color:white;
+    background:#151515;
+    padding:12px 20px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    background:#262626;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#8e8e8e;
+}
+
+.glow{
+    text-shadow:
+    0 0 10px white,
+    0 0 20px white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="glow">Nisoliii</h1>
+    <p class="subtitle">
+        Stories, darkness and imagination.
+    </p>
+</header>
+
+<section>
+    <h2 class="section-title">Hakkımda</h2>
+
+    <div class="about">
+        Merhaba, ben Nisoliii.
+        Kitap yazmayı, yeni dünyalar kurmayı ve
+        karakterler yaratmayı seviyorum.
+        Bu site yazdığım hikâyeleri paylaşmak ve
+        okuyucularımla buluşmak için oluşturuldu.
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Kitaplarım</h2>
+
+    <div class="books">
+
+        <div class="book-card">
+            <h3>Kitap Adı</h3>
+            <p>
+                Buraya kitabının açıklamasını yaz.
+            </p>
+        </div>
+
+        <div class="book-card">
+            <h3>Kitap Adı</h3>
+            <p>
+                Buraya ikinci kitabını ekleyebilirsin.
+            </p>
+        </div>
+
+        <div class="book-card">
+            <h3>Kitap Adı</h3>
+            <p>
+                Buraya üçüncü kitabını ekleyebilirsin.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Sosyal Medya</h2>
+
+    <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Wattpad</a>
+        <a href="#">Pinterest</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Nisoliii • All Rights Reserved
+</footer>
+
+</body>
+</html>
